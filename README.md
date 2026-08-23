@@ -1,4 +1,5 @@
 # DevOps Daily Agent
+-AWS Weekly Challenge
 
 An always-on AI-powered agent that automatically generates and stores a daily DevOps tip using AWS services.
 
